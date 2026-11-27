@@ -1,0 +1,28 @@
+{
+  "id": "cc311edd-161b-5e30-8b77-75566c0b2682",
+  "name": "Contoso Service Base",
+  "publisher": "Contoso Demo",
+  "version": "1.0.0.0",
+  "brief": "Equipment and service zones. The app the agent must not change.",
+  "description": "Clean-room base app for the governance-first AI coding agent demo.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "25.0.0.0",
+  "application": "25.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50049
+    }
+  ],
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith"
+  ],
+  "target": "Cloud"
+}

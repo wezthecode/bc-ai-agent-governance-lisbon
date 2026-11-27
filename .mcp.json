@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "al": {
+      "command": "al",
+      "args": [
+        "launchmcpserver",
+        "extension",
+        "base-app",
+        "--transport",
+        "stdio"
+      ]
+    }
+  }
+}

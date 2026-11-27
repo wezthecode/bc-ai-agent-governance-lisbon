@@ -1,0 +1,9 @@
+{
+  "folders": [
+    { "name": "base-app (read-only for agents)", "path": "base-app" },
+    { "name": "extension", "path": "extension" }
+  ],
+  "settings": {
+    "al.enableCodeAnalysis": true
+  }
+}

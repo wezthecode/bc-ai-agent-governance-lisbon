@@ -1,0 +1,35 @@
+{
+  "id": "54552a9f-64d2-5786-9b3f-54385f357885",
+  "name": "Contoso Service Visits",
+  "publisher": "Contoso Demo",
+  "version": "1.0.0.0",
+  "brief": "Service visits against base-app equipment. Built by an AI coding agent under AGENTS.md.",
+  "description": "The extension the agent builds in the demo.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "cc311edd-161b-5e30-8b77-75566c0b2682",
+      "name": "Contoso Service Base",
+      "publisher": "Contoso Demo",
+      "version": "1.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "25.0.0.0",
+  "application": "25.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith"
+  ],
+  "target": "Cloud"
+}
