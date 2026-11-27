@@ -28,14 +28,14 @@ Using a trial that belongs to your employer or a client? Fine for trying it out.
 ## 2. Clone the repo
 
 ```shell
-git clone https://github.com/wezthecode/bc-ai-agent-governance.git
-cd bc-ai-agent-governance
+git clone https://github.com/wezthecode/bc-ai-agent-governance-lisbon.git
+cd bc-ai-agent-governance-lisbon
 code bc-ai-agent-governance.code-workspace
 ```
 
 **Open the workspace file, not the folder.** The repo holds two AL apps in subfolders, and the AL extension needs each app as its own workspace folder. If you open the repo root instead, **AL: Download symbols** fails with *app.json does not exist or is not valid*. In VS Code: **File → Open Workspace from File…** → `bc-ai-agent-governance.code-workspace`.
 
-Run the agent from the **repo root** in a terminal (`cd bc-ai-agent-governance` then `claude`), so it picks up `AGENTS.md`, the hook and `.mcp.json`.
+Run the agent from the **repo root** in a terminal (`cd bc-ai-agent-governance-lisbon` then `claude`), so it picks up `AGENTS.md`, the hook and `.mcp.json`.
 
 ## 3. Connect both apps to your sandbox
 
